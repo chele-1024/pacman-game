@@ -341,7 +341,7 @@ while running:
                     state = "menu"
 
 
-    # Update and drawing
+    # Update and drawing0000000000000000000000000000000000000000
     if state == "menu":
         draw_main_menu(screen, selected_menu)
 
